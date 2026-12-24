@@ -1,19 +1,23 @@
-# Phong Tran
+# Hi, I'm Phong 👋
 
-Full-stack developer. Mình làm web app bằng TypeScript, React và Node.
+Full-stack developer building web apps with TypeScript, React and Node.
 
-## Dự án nổi bật
+## Featured project
 
-### [Gọi món QR](https://github.com/nowornever1206/qr-order)
+### [QR Table Ordering](https://github.com/nowornever1206/qr-order)
 
-Khách quét QR ở bàn để gọi món, bếp nhận đơn ngay, chủ quán xem doanh thu.
+Guests scan a QR code to order, the kitchen sees it instantly, the owner tracks daily revenue.
 
-- Đơn và trạng thái cập nhật tức thời bằng Server-Sent Events
-- Gửi lại khi rớt mạng không tạo đơn trùng
-- Phân quyền bếp và chủ quán, giá tính ở máy chủ
+<a href="https://github.com/nowornever1206/qr-order">
+  <img src="https://raw.githubusercontent.com/nowornever1206/qr-order/main/docs/bep.jpg" width="560" alt="Kitchen screen showing two pending orders">
+</a>
+
+- Live order updates with Server-Sent Events
+- Retrying after a dropped connection never creates a duplicate order
+- Separate kitchen and owner roles; prices are computed on the server
 
 `TypeScript` `React` `Node` `SQLite`
 
-## Công nghệ
+## Tools
 
 TypeScript · JavaScript · React · Node · SQLite · Python
