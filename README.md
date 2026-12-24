@@ -4,6 +4,15 @@ Full-stack developer building web apps with TypeScript, React and Node.
 
 ## Featured projects
 
+### [ParcelForward](https://github.com/nowornever1206/parcelforward-showcase)
+
+A web app for parcel agencies that consolidate goods and forward them abroad. Source is private.
+
+- Role-based screens, two-party handover scans, packing video evidence
+- Agency data isolated in the service layer and with PostgreSQL row-level security
+
+`Next.js` `React` `TypeScript` `PostgreSQL`
+
 ### [QR Table Ordering](https://github.com/nowornever1206/qr-order)
 
 Guests scan a QR code to order, the kitchen sees it instantly, the owner tracks daily revenue.
@@ -26,4 +35,4 @@ Measures the motion in a video, saves it as a validated spec and generates Remot
 
 ## Tools
 
-TypeScript · JavaScript · React · Node · SQLite · Python · OpenCV
+TypeScript · JavaScript · React · Next.js · Node · PostgreSQL · SQLite · Python · OpenCV
