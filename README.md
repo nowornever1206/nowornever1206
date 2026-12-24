@@ -2,7 +2,7 @@
 
 Full-stack developer building web apps with TypeScript, React and Node.
 
-## Featured project
+## Featured projects
 
 ### [QR Table Ordering](https://github.com/nowornever1206/qr-order)
 
@@ -18,6 +18,12 @@ Guests scan a QR code to order, the kitchen sees it instantly, the owner tracks 
 
 `TypeScript` `React` `Node` `SQLite`
 
+### [MotionForge](https://github.com/nowornever1206/motionforge)
+
+Measures the motion in a video, saves it as a validated spec and generates Remotion code from it.
+
+`Python` `OpenCV` `NumPy` `Pydantic`
+
 ## Tools
 
-TypeScript · JavaScript · React · Node · SQLite · Python
+TypeScript · JavaScript · React · Node · SQLite · Python · OpenCV
