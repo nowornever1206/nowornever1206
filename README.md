@@ -21,7 +21,7 @@ Financial statements and tax returns for Vietnamese accounting offices. [Public 
 
 ### [LedgerFlow Reconcile](https://github.com/nowornever1206/ledgerflow-reconcile-showcase)
 
-E-invoice reconciliation from PDF and XML, with deterministic calculations. [Website](https://ledgerflow-bctc.vercel.app). Source is private.
+E-invoice reconciliation from PDF and XML, with deterministic calculations. [Website](https://ledgerflow-bctc.vercel.app). [Source code](https://github.com/nowornever1206/ledgerflow-reconcile-source).
 
 `Python` `Vercel`
 
