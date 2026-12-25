@@ -51,6 +51,12 @@ Measures the motion in a video, saves it as a validated spec and generates Remot
 
 `Python` `OpenCV` `NumPy` `Pydantic`
 
+### [EMBERFALL](https://github.com/nowornever1206/emberfall)
+
+Browser action RPG with art generated in code and 799 tests.
+
+`TypeScript` `Phaser` `Vitest`
+
 ## Tools
 
 TypeScript · JavaScript · React · Next.js · Node · PostgreSQL · SQLite · Python · OpenCV
