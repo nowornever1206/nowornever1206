@@ -6,7 +6,7 @@ Full-stack developer building web apps with TypeScript, React and Node.
 
 ### [ParcelForward](https://github.com/nowornever1206/parcelforward-showcase)
 
-A web app for parcel agencies that consolidate goods and forward them abroad. Source is private.
+A web app for parcel agencies that consolidate goods and forward them abroad. [Source code](https://github.com/nowornever1206/parcelforward-source).
 
 - Role-based screens, two-party handover scans, packing video evidence
 - Agency data isolated in the service layer and with PostgreSQL row-level security
@@ -15,7 +15,7 @@ A web app for parcel agencies that consolidate goods and forward them abroad. So
 
 ### [LedgerFlow Office](https://github.com/nowornever1206/ledgerflow-office-showcase)
 
-Financial statements and tax returns for Vietnamese accounting offices. [Public demo](https://ledgerflow-thue.vercel.app). Source is private.
+Financial statements and tax returns for Vietnamese accounting offices. [Public demo](https://ledgerflow-thue.vercel.app). [Source code](https://github.com/nowornever1206/ledgerflow-office-source).
 
 `Next.js` `TypeScript` `PostgreSQL`
 
@@ -27,7 +27,7 @@ E-invoice reconciliation from PDF and XML, with deterministic calculations. [Web
 
 ### [TANCA](https://github.com/nowornever1206/tanca-showcase)
 
-Construction-site attendance with QR codes, location and photo evidence. Source is private.
+Construction-site attendance with QR codes, location and photo evidence. [Source code](https://github.com/nowornever1206/tanca-source).
 
 `Next.js` `TypeScript` `PostgreSQL` `Drizzle`
 
