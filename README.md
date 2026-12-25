@@ -13,6 +13,24 @@ A web app for parcel agencies that consolidate goods and forward them abroad. So
 
 `Next.js` `React` `TypeScript` `PostgreSQL`
 
+### [LedgerFlow Office](https://github.com/nowornever1206/ledgerflow-office-showcase)
+
+Financial statements and tax returns for Vietnamese accounting offices. [Public demo](https://ledgerflow-thue.vercel.app). Source is private.
+
+`Next.js` `TypeScript` `PostgreSQL`
+
+### [LedgerFlow Reconcile](https://github.com/nowornever1206/ledgerflow-reconcile-showcase)
+
+E-invoice reconciliation from PDF and XML, with deterministic calculations. [Website](https://ledgerflow-bctc.vercel.app). Source is private.
+
+`Python` `Vercel`
+
+### [TANCA](https://github.com/nowornever1206/tanca-showcase)
+
+Construction-site attendance with QR codes, location and photo evidence. Source is private.
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle`
+
 ### [QR Table Ordering](https://github.com/nowornever1206/qr-order)
 
 Guests scan a QR code to order, the kitchen sees it instantly, the owner tracks daily revenue.
